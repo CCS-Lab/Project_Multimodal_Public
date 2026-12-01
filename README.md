@@ -222,13 +222,22 @@ Please do not include participant information or restricted datasets in public G
 
 ## Citation
 
-This repository accompanies the accepted paper:
+Please cite the published paper:
 
-**Forecasting Next-Day Alcohol Craving in Individuals with Problematic Alcohol UseDrinkers w With Multimodal Data and a Tiny Recurrent Neural Network: Prospective Longitudinal Study**
+Lee D, Lee JY, Lee H, Kwon M, Song S, Yoon J, Jung YC, Ahn WY, Choi JS. Forecasting Next-Day Alcohol Craving in Individuals With Problematic Alcohol Use With Multimodal Data and a Tiny Recurrent Neural Network: Prospective Longitudinal Study. *J Med Internet Res*. 2026;28:e101973. doi: [10.2196/101973](https://doi.org/10.2196/101973).
 
-The author list, journal, and DOI will be added when the publication details are available. Please cite the associated paper when using this code.
-
-<!-- Replace this note with the verified citation and BibTeX entry. -->
+```bibtex
+@article{Lee2026AlcoholCraving,
+  author  = {Lee, Dongwon and Lee, Ji-Yoon and Lee, Hyeonmin and Kwon, Mina and Song, Suyeon and Yoon, Jeonghyun and Jung, Young-Chul and Ahn, Woo-Young and Choi, Jung-Seok},
+  title   = {Forecasting Next-Day Alcohol Craving in Individuals With Problematic Alcohol Use With Multimodal Data and a Tiny Recurrent Neural Network: Prospective Longitudinal Study},
+  journal = {Journal of Medical Internet Research},
+  year    = {2026},
+  volume  = {28},
+  pages   = {e101973},
+  doi     = {10.2196/101973},
+  url     = {https://www.jmir.org/2026/1/e101973/}
+}
+```
 
 ## License
 
